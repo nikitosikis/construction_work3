@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="340.922312pt" height="297.144pt" viewBox="0 0 340.922312 297.144" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="536.482537pt" height="380.304pt" viewBox="0 0 536.482537 380.304" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-13T21:44:06.855240</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,192 +20,188 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 297.144 
-L 340.922312 297.144 
-L 340.922312 -0 
-L 0 -0 
+   <path d="M 0 380.304 
+L 536.482537 380.304 
+L 536.482537 0 
+L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 43.455063 209.4405 
-L 259.440063 209.4405 
-L 259.440063 195.696 
-L 43.455063 195.696 
+    <path d="M 96.444878 245.930049 
+L 341.868293 245.930049 
+L 341.868293 230.312195 
+L 96.444878 230.312195 
 z
-" clip-path="url(#p6b86f44478)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p9fe7fa8b9b)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 43.455063 258.528 
-L 259.440063 258.528 
-L 259.440063 209.4405 
-L 43.455063 209.4405 
+    <path d="M 96.444878 301.708098 
+L 341.868293 301.708098 
+L 341.868293 245.930049 
+L 96.444878 245.930049 
 z
-" clip-path="url(#p6b86f44478)" style="fill: url(#h41057f2ef6); stroke: #000000; stroke-linejoin: miter"/>
+" clip-path="url(#p9fe7fa8b9b)" style="fill: url(#h9918d37424); stroke: #000000; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 92.542563 195.696 
-L 228.024063 195.696 
-L 228.024063 68.0685 
-L 200.535063 68.0685 
-L 200.535063 168.207 
-L 92.542563 168.207 
+    <path d="M 152.222927 230.312195 
+L 306.170341 230.312195 
+L 306.170341 85.289268 
+L 274.934634 85.289268 
+L 274.934634 199.076488 
+L 152.222927 199.076488 
 z
-" clip-path="url(#p6b86f44478)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#p9fe7fa8b9b)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 92.542563 195.696 
-L 92.542563 183.915 
-L 80.761563 195.696 
+    <path d="M 152.222927 230.312195 
+L 152.222927 216.925463 
+L 138.836195 230.312195 
 z
-" clip-path="url(#p6b86f44478)"/>
+" clip-path="url(#p9fe7fa8b9b)"/>
    </g>
    <g id="patch_6">
-    <path d="M 228.024063 195.696 
-L 228.024063 183.915 
-L 239.805063 195.696 
+    <path d="M 306.170341 230.312195 
+L 306.170341 216.925463 
+L 319.557073 230.312195 
 z
-" clip-path="url(#p6b86f44478)"/>
+" clip-path="url(#p9fe7fa8b9b)"/>
    </g>
    <g id="line2d_1">
-    <path d="M 92.542563 289.944 
-L 92.542563 7.2 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #808080; stroke-width: 0.7"/>
+    <path d="M 152.222927 373.104 
+L 152.222927 7.2 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #808080; stroke-width: 0.7"/>
    </g>
    <g id="line2d_2">
-    <path d="M 43.455063 262.455 
-L 92.542563 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+    <path d="M 96.444878 306.170341 
+L 152.222927 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
-    <path d="M 37.564563 270.309 
-L 43.455063 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 89.751512 315.094829 
+L 96.444878 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
-    <path d="M 44.577063 270.309 
-L 50.467563 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 97.719805 315.094829 
+L 104.413171 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
-    <path d="M 51.589563 270.309 
-L 57.480063 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 105.688098 315.094829 
+L 112.381463 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
-    <path d="M 58.602063 270.309 
-L 64.492563 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 113.65639 315.094829 
+L 120.349756 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
-    <path d="M 65.614563 270.309 
-L 71.505063 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 121.624683 315.094829 
+L 128.318049 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
-    <path d="M 72.627063 270.309 
-L 78.517563 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 129.592976 315.094829 
+L 136.286341 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_9">
-    <path d="M 79.639563 270.309 
-L 85.530063 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 137.561268 315.094829 
+L 144.254634 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_10">
-    <path d="M 86.652063 270.309 
-L 92.542563 262.455 
-" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 145.529561 315.094829 
+L 152.222927 306.170341 
+" clip-path="url(#p9fe7fa8b9b)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="patch_7">
-    <path d="M 214.279563 66.069527 
-Q 214.279563 44.50817 214.279563 24.735667 
+    <path d="M 290.552488 83.292371 
+Q 290.552488 58.516327 290.552488 35.529137 
 " style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
-    <path d="M 212.279563 28.735667 
-L 214.279563 24.735667 
-L 216.279563 28.735667 
+    <path d="M 288.552488 39.529137 
+L 290.552488 35.529137 
+L 292.552488 39.529137 
 " style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="220.170063" y="36.6525" transform="rotate(-0 220.170063 36.6525)">F = 7500 Н</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="297.245854" y="49.591317" transform="rotate(-0 297.245854 49.591317)">F = 7500 Н</text>
    </g>
    <g id="patch_8">
-    <path d="M 23.820063 198.588442 
-Q 23.820063 227.110351 23.820063 255.632259 
+    <path d="M 67.440293 233.206788 
+Q 67.440293 266.008515 67.440293 298.810241 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 21.820063 202.588442 
-L 23.820063 198.588442 
-L 25.820063 202.588442 
+    <path d="M 65.440293 237.206788 
+L 67.440293 233.206788 
+L 69.440293 237.206788 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 25.820063 251.632259 
-L 23.820063 255.632259 
-L 21.820063 251.632259 
+    <path d="M 69.440293 294.810241 
+L 67.440293 298.810241 
+L 65.440293 294.810241 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_2">
-    <g id="patch_9">
-     <path d="M 17.878125 267.887 
-L 17.878125 186.337 
-L 6.2 186.337 
-L 6.2 267.887 
-z
-" style="fill: #ffffff"/>
-    </g>
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(14.798438 266.887) rotate(-90)">7 + 25 = 32 мм</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(54.581814 305.785146) rotate(-90)">7 + 25 = 32 мм</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="116.104563" y="238.893" transform="rotate(-0 116.104563 238.893)">Накладка 25 мм, сталь 20</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(100.94942 122.325979)">x = 0:</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(55.572701 134.643573)">край заделки</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="104.323563" y="284.0535" transform="rotate(-0 104.323563 284.0535)">Накладка входит в заделку вместе с пластиной</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(382.028488 129.019345)">Швы контура:</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(382.028488 141.336939)">k = 6 мм</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 373.104 136.605073 
+Q 345.772756 182.900854 318.953059 228.330136 
+" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 322.708844 225.902363 
+L 318.953059 228.330136 
+L 319.264312 223.868844 
+" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="text_5">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(47.382063 89.406469)">x = 0:</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(47.382063 99.4845)">край заделки</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(382.028488 245.037686)">Швы накладки:</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(382.028488 257.35528)">k = 7 мм</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 373.104 248.161171 
+Q 357.486146 247.04561 342.871966 246.00174 
+" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 346.719307 248.281645 
+L 342.871966 246.00174 
+L 347.004295 244.291811 
+" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="text_6">
-    <g id="patch_10">
-     <path d="M 54.246063 131.798719 
-L 172.314813 131.798719 
-L 172.314813 111.030375 
-L 54.246063 111.030375 
-z
-" style="fill: #ffffff"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(55.236063 118.858969)">Контур верхней детали:</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(55.236063 128.937)">k = 6 мм</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(382.028488 298.584613)">Накладка 25 мм,</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(382.028488 310.902207)">сталь 20</text>
    </g>
    <g id="patch_11">
-    <path d="M 162.74189 166.103947 
-Q 203.33142 187.308678 243.128185 208.099254 
-" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 240.77084 204.836904 
-L 243.128185 208.099254 
-L 239.103898 208.02772 
-" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 373.104 301.708098 
+Q 357.486146 293.899171 342.768293 286.540244 
+" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 345.451574 290.117953 
+L 342.768293 286.540244 
+L 347.240429 286.540244 
+" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="text_7">
-    <g id="patch_12">
-     <path d="M 103.333563 165.178219 
-L 178.852 165.178219 
-L 178.852 144.409875 
-L 103.333563 144.409875 
-z
-" style="fill: #ffffff"/>
-    </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(104.323563 152.238469)">Швы накладки:</text>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(104.323563 162.3165)">k = 7 мм</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(170.071902 345.004486)">Накладка входит в заделку</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(170.071902 356.202299)">вместе с пластиной</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p6b86f44478">
-   <rect x="17.929563" y="7.2" width="294.525" height="282.744"/>
+  <clipPath id="p9fe7fa8b9b">
+   <rect x="7.2" y="7.2" width="522.082537" height="365.904"/>
   </clipPath>
  </defs>
  <defs>
-  <pattern id="h41057f2ef6" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+  <pattern id="h9918d37424" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="#ececec"/>
    <path d="M -36 36 
 L 36 -36 

@@ -10,7 +10,8 @@ from matplotlib.patches import Rectangle, Polygon, Circle
 from calculate import ROOT, calculate
 
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10,
-                     'svg.fonttype': 'none', 'axes.spines.top': False,
+                     'svg.fonttype': 'none', 'svg.hashsalt': 'lab3-variant16',
+                     'axes.spines.top': False,
                      'axes.spines.right': False})
 FIG = ROOT/'figures'
 FIG.mkdir(exist_ok=True)
@@ -26,16 +27,20 @@ def number(x, n=2):
 
 def save(fig, name):
     fig.savefig(FIG/(name+'.png'), dpi=200, bbox_inches='tight', facecolor='white')
-    fig.savefig(FIG/(name+'.svg'), bbox_inches='tight', facecolor='white')
+    fig.savefig(FIG/(name+'.svg'), bbox_inches='tight', facecolor='white',
+                metadata={'Date': None})
     plt.close(fig)
 
 
-def dim(ax, xy1, xy2, label, off=(0, 0), rotation=0):
+def dim(ax, xy1, xy2, label, off=None, rotation=0):
+    horizontal = xy1[1] == xy2[1]
+    if off is None:
+        off = (0, 2.5) if horizontal else (-4.5, 0)
     ax.annotate('', xy=xy1, xytext=xy2,
                 arrowprops=dict(arrowstyle='<->', color='black', lw=.8))
     mid = ((xy1[0]+xy2[0])/2+off[0], (xy1[1]+xy2[1])/2+off[1])
-    ax.text(*mid, label, ha='center', va='center', rotation=rotation,
-            bbox=dict(facecolor='white', edgecolor='none', pad=1))
+    ax.text(*mid, label, ha='center', va='bottom' if horizontal else 'center',
+            rotation=rotation)
 
 
 def side(ax, kind=None, reinforced=False):
@@ -55,19 +60,13 @@ def side(ax, kind=None, reinforced=False):
     if kind == 'W':
         for x, sign in [(0, -1), (69, 1)]:
             ax.add_patch(Polygon([(x, 0), (x, 6), (x+sign*6, 0)], fc='black'))
-        if not reinforced:
-            ax.text(18, 30, 'Швы k = 6 мм', ha='center')
     if kind in ['B', 'R']:
         x = 43 if kind == 'B' else 41
         ax.add_patch(Rectangle((x-2, -15), 4, 37, fc='#cccccc', ec='black'))
         ax.add_patch(Rectangle((x-12, 14), 24, 4, fc='white', ec='black'))
         ax.add_patch(Rectangle((x-9, -15), 18, 8, fc='white', ec='black'))
-        ax.text(0, 37, '2×M12' if kind == 'B' else '4×Ø10', ha='left')
-        ax.text(0, 26, 'под шайбой' if kind == 'B' else 'стальные головки', fontsize=9)
     if kind == 'G':
         ax.plot([0, 69], [.3, .3], 'k-', lw=3)
-        ax.text(8, 34, 'Клей 0,2 мм')
-        ax.annotate('', xy=(20, 1), xytext=(20, 28), arrowprops=dict(arrowstyle='->'))
     ax.set_xlim(-38, 112)
     ax.set_ylim(-48 if reinforced else -25, 96)
     ax.set_aspect('equal')
@@ -76,7 +75,7 @@ def side(ax, kind=None, reinforced=False):
 
 fig, axs = plt.subplots(1, 2, figsize=(10, 4.7), gridspec_kw={'width_ratios': [1.35, 1]})
 side(axs[0])
-dim(axs[0], (0, -19), (55, -19), 'A = 55 мм', (0, -1))
+dim(axs[0], (0, -19), (55, -19), 'A = 55 мм')
 dim(axs[0], (93, 0), (93, 65), 'B = 65 мм', (7, 0), 90)
 axs[0].text(-35, 1, 'S₁ = 7', fontsize=9)
 axs[0].text(73, 36, 'S₂ = 14', rotation=90, fontsize=9)
@@ -85,57 +84,69 @@ ax=axs[1]
 ax.add_patch(Rectangle((-25, -42.5), 110, 85, fc='white', ec='black'))
 ax.add_patch(Rectangle((0, -37.5), 69, 75, fc='#f1f1f1', ec='black'))
 ax.plot([55, 55], [-37.5, 37.5], 'k-')
-ax.plot([62, 62], [-47, 47], 'k--', lw=.7)
+ax.plot([62, 62], [-44, 47], 'k--', lw=.7)
 dim(ax, (-32, -42.5), (-32, 42.5), 'L₁ = 85 мм', (-5, 0), 90)
 dim(ax, (93, -37.5), (93, 37.5), 'L₂ = 75 мм', (5, 0), 90)
-dim(ax, (0, -54), (69, -54), 'c = A + S₂ = 69 мм')
-ax.text(62, 51, 'Ось силы x = 62 мм', ha='center', fontsize=9)
-ax.set_xlim(-48, 108); ax.set_ylim(-67, 65); ax.set_aspect('equal'); ax.axis('off')
+dim(ax, (0, -62), (69, -62), 'c = A + S₂ = 69 мм')
+ax.text(62, 54, 'Ось силы x = 62 мм', ha='center', fontsize=9)
+ax.set_xlim(-48, 108); ax.set_ylim(-73, 65); ax.set_aspect('equal'); ax.axis('off')
 ax.set_title('Вид сверху: принятая интерпретация L₁, L₂', fontsize=10, fontweight='bold')
 save(fig, 'geometry')
 
 for kind in ['W', 'B', 'R', 'G']:
-    fig, axs = plt.subplots(1, 2, figsize=(10, 4.4))
+    fig, axs = plt.subplots(1, 2, figsize=(10, 4.7))
     side(axs[0], kind, reinforced=False)
-    axs[0].set_title('Вид сбоку, усиление основания не показано', fontsize=10)
+    axs[0].set_title('Вид сбоку (без усиления основания)', fontsize=10)
     ax = axs[1]
     ax.add_patch(Rectangle((0, -37.5), 69, 75, fc='white', ec='black', lw=1.2))
     ax.add_patch(Rectangle((55, -37.5), 14, 75, fc='#eeeeee', ec='black'))
     if kind == 'W':
         ax.plot([0, 69, 69, 0, 0], [-37.5, -37.5, 37.5, 37.5, -37.5], 'k-', lw=4)
-        ax.text(31, 0, 'Контурный шов\nk = 6 мм', ha='center')
+        ax.text(85, 9, 'Шов k = 6 мм\nпо контуру', ha='left', va='bottom')
+        ax.annotate('', xy=(69, 4), xytext=(81, 9),
+                    arrowprops=dict(arrowstyle='->', lw=.8))
     elif kind == 'B':
         for y in b['y']:
             ax.add_patch(Circle((b['x'], y), 12, fc='white', ec='black'))
             ax.add_patch(Circle((b['x'], y), 6.5, fc='white', ec='black'))
         dim(ax, (43, -50), (0, -50), 'x = 43 мм')
-        ax.text(8, 0, '2 отв. Ø13', fontsize=9)
+        ax.text(34.5, 45, '2 отв. Ø13; шайбы Ø24', fontsize=9,
+                ha='center', va='bottom')
     elif kind == 'R':
         for x in r['x']:
             for y in r['y']:
                 ax.add_patch(Circle((x, y), 9, fc='white', ec='black'))
                 ax.add_patch(Circle((x, y), 5.25, fc='white', ec='black'))
-        ax.text(28, 0, '4 отв. Ø10,5', fontsize=9, ha='center')
+        ax.text(34.5, 45, '4 отв. Ø10,5; головки Ø18', fontsize=9,
+                ha='center', va='bottom')
         dim(ax, (14, -50), (41, -50), '27 мм')
     else:
         ax.add_patch(Rectangle((0, -37.5), 69, 75, fc='white', ec='black', hatch='...'))
-        ax.text(34.5, 0, '69 × 75 мм\nслой 0,2 мм', ha='center',
-                bbox=dict(fc='white', ec='none', pad=3))
+        ax.text(34.5, 45, 'Клеевой слой 0,2 мм', fontsize=9,
+                ha='center', va='bottom')
+        dim(ax, (0, -51), (69, -51), '69 мм')
+        dim(ax, (79, -37.5), (79, 37.5), '75 мм', (7, 0), 90)
     ax.set_title('Вид сверху', fontsize=10)
-    ax.set_aspect('equal'); ax.set_xlim(-13, 88); ax.set_ylim(-61, 58); ax.axis('off')
+    ax.set_aspect('equal'); ax.set_xlim(-22, 139); ax.set_ylim(-64, 65); ax.axis('off')
     save(fig, 'sketch_'+kind)
 
-fig, ax = plt.subplots(figsize=(8, 5.1))
+fig, ax = plt.subplots(figsize=(10, 6.6))
 side(ax, 'W', reinforced=True)
-dim(ax, (-35, -32), (-35, 0), '7 + 25 = 32 мм', (-6, 0), 90)
-ax.text(12, -22, 'Накладка 25 мм, сталь 20', fontsize=10)
-ax.text(6, -45, 'Накладка входит в заделку вместе с пластиной', fontsize=9)
-ax.text(-23, 49, 'x = 0:\nкрай заделки', fontsize=9)
-ax.text(-19, 34, 'Контур верхней детали:\nk = 6 мм', fontsize=9,
-        bbox=dict(fc='white',ec='none',pad=1))
-ax.annotate('Швы накладки:\nk = 7 мм', xy=(78,-7), xytext=(6,17),
-            fontsize=9, bbox=dict(fc='white',ec='none',pad=1),
-            arrowprops=dict(arrowstyle='->',lw=.8))
+dim(ax, (-38, -32), (-38, 0), '7 + 25 = 32 мм', (-7, 0), 90)
+ax.text(-8, 47, 'x = 0:\nкрай заделки', fontsize=11, ha='right', va='center')
+ax.text(103, 44, 'Швы контура:\nk = 6 мм', fontsize=11, va='center')
+ax.annotate('', xy=(74.5, .5), xytext=(99, 42),
+            arrowprops=dict(arrowstyle='->', lw=.9, shrinkA=0, shrinkB=0))
+ax.text(103, -8, 'Швы накладки:\nk = 7 мм', fontsize=11, va='center')
+ax.annotate('', xy=(85, -7), xytext=(99, -8),
+            arrowprops=dict(arrowstyle='->', lw=.9, shrinkA=0, shrinkB=0))
+ax.text(103, -32, 'Накладка 25 мм,\nсталь 20', fontsize=11, va='center')
+ax.annotate('', xy=(85, -25), xytext=(99, -32),
+            arrowprops=dict(arrowstyle='->', lw=.9, shrinkA=0, shrinkB=0))
+ax.text(8, -48, 'Накладка входит в заделку\nвместе с пластиной', fontsize=10,
+        ha='left', va='top')
+ax.set_xlim(-65, 169)
+ax.set_ylim(-64, 100)
 save(fig, 'selected')
 
 fig, axs = plt.subplots(1, 2, figsize=(9.5, 3.5))
@@ -367,7 +378,7 @@ $\tau_{\max}=@@FT@@\MPa$.
 местную работу стойки от точечного захвата. При фактическом приложении
 силы через отверстие потребуются его размеры и отдельная проверка.
 
-\fig{selected.png}{0.86}{Рекомендуемая компоновка W с накладкой 25 мм}
+\fig{selected.png}{1.0}{Рекомендуемая компоновка W с накладкой 25 мм}
 Резерв всего выбранного узла определяется основным поперечным швом:
 $n_{\min}=@@WN@@$. Непрерывные швы упрощают передачу усилия и
 исключают температурную релаксацию резьбового затяга.
