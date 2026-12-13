@@ -1,0 +1,21 @@
+{
+  "pdf_pages": 17,
+  "toc_entries": 18,
+  "external_links": 4,
+  "all_page_text_within_paper": true,
+  "no_overfull_boxes": true,
+  "no_unresolved_references": true,
+  "no_invalid_math_indices": true,
+  "all_pages_rendered": true,
+  "calculation_checks": {
+    "weld_force_error": 0.0,
+    "weld_moment_error": 0.0,
+    "adhesive_force_relative_error": 1.1102230246251565e-16,
+    "adhesive_moment_relative_error": 2.0000000100495186e-08,
+    "section_inertia_relative_error": 1.999999987845058e-08,
+    "zero_load_stress": 0.0,
+    "reserve_scaling_relative_error": 0.0
+  },
+  "selected_reserve": 1.3419831321255875,
+  "review": "Every page rendered and inspected; nominal educational models, no physical testing."
+}

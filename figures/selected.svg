@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="340.922312pt" height="297.144pt" viewBox="0 0 340.922312 297.144" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T21:44:06.855240</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 297.144 
+L 340.922312 297.144 
+L 340.922312 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.455063 209.4405 
+L 259.440063 209.4405 
+L 259.440063 195.696 
+L 43.455063 195.696 
+z
+" clip-path="url(#p6b86f44478)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 43.455063 258.528 
+L 259.440063 258.528 
+L 259.440063 209.4405 
+L 43.455063 209.4405 
+z
+" clip-path="url(#p6b86f44478)" style="fill: url(#h41057f2ef6); stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 92.542563 195.696 
+L 228.024063 195.696 
+L 228.024063 68.0685 
+L 200.535063 68.0685 
+L 200.535063 168.207 
+L 92.542563 168.207 
+z
+" clip-path="url(#p6b86f44478)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 92.542563 195.696 
+L 92.542563 183.915 
+L 80.761563 195.696 
+z
+" clip-path="url(#p6b86f44478)"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 228.024063 195.696 
+L 228.024063 183.915 
+L 239.805063 195.696 
+z
+" clip-path="url(#p6b86f44478)"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 92.542563 289.944 
+L 92.542563 7.2 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #808080; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 43.455063 262.455 
+L 92.542563 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 37.564563 270.309 
+L 43.455063 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 44.577063 270.309 
+L 50.467563 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 51.589563 270.309 
+L 57.480063 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 58.602063 270.309 
+L 64.492563 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 65.614563 270.309 
+L 71.505063 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 72.627063 270.309 
+L 78.517563 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 79.639563 270.309 
+L 85.530063 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 86.652063 270.309 
+L 92.542563 262.455 
+" clip-path="url(#p6b86f44478)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 214.279563 66.069527 
+Q 214.279563 44.50817 214.279563 24.735667 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 212.279563 28.735667 
+L 214.279563 24.735667 
+L 216.279563 28.735667 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="220.170063" y="36.6525" transform="rotate(-0 220.170063 36.6525)">F = 7500 Н</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 23.820063 198.588442 
+Q 23.820063 227.110351 23.820063 255.632259 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 21.820063 202.588442 
+L 23.820063 198.588442 
+L 25.820063 202.588442 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 25.820063 251.632259 
+L 23.820063 255.632259 
+L 21.820063 251.632259 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <g id="patch_9">
+     <path d="M 17.878125 267.887 
+L 17.878125 186.337 
+L 6.2 186.337 
+L 6.2 267.887 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(14.798438 266.887) rotate(-90)">7 + 25 = 32 мм</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="116.104563" y="238.893" transform="rotate(-0 116.104563 238.893)">Накладка 25 мм, сталь 20</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="104.323563" y="284.0535" transform="rotate(-0 104.323563 284.0535)">Накладка входит в заделку вместе с пластиной</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(47.382063 89.406469)">x = 0:</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(47.382063 99.4845)">край заделки</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_10">
+     <path d="M 54.246063 131.798719 
+L 172.314813 131.798719 
+L 172.314813 111.030375 
+L 54.246063 111.030375 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(55.236063 118.858969)">Контур верхней детали:</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(55.236063 128.937)">k = 6 мм</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 162.74189 166.103947 
+Q 203.33142 187.308678 243.128185 208.099254 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 240.77084 204.836904 
+L 243.128185 208.099254 
+L 239.103898 208.02772 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_12">
+     <path d="M 103.333563 165.178219 
+L 178.852 165.178219 
+L 178.852 144.409875 
+L 103.333563 144.409875 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(104.323563 152.238469)">Швы накладки:</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(104.323563 162.3165)">k = 7 мм</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6b86f44478">
+   <rect x="17.929563" y="7.2" width="294.525" height="282.744"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h41057f2ef6" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ececec"/>
+   <path d="M -36 36 
+L 36 -36 
+M -32 40 
+L 40 -32 
+M -28 44 
+L 44 -28 
+M -24 48 
+L 48 -24 
+M -20 52 
+L 52 -20 
+M -16 56 
+L 56 -16 
+M -12 60 
+L 60 -12 
+M -8 64 
+L 64 -8 
+M -4 68 
+L 68 -4 
+M 0 72 
+L 72 0 
+M 4 76 
+L 76 4 
+M 8 80 
+L 80 8 
+M 12 84 
+L 84 12 
+M 16 88 
+L 88 16 
+M 20 92 
+L 92 20 
+M 24 96 
+L 96 24 
+M 28 100 
+L 100 28 
+M 32 104 
+L 104 32 
+M 36 108 
+L 108 36 
+" style="fill: #000000; stroke: #000000; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>
